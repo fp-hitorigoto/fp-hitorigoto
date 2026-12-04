@@ -143,6 +143,7 @@ https://youtu.be/EaHrw7JnZcI
 - **一言解説**：動くのは差額だけ。積立金を取り崩して差額を計上する
 - **分野タグ**：#保険料積立金 #雑収入
 - **本編**：https://youtu.be/L9ODc-QWkOk
+- 状態：**✅投稿済み（2026-12-05／4プラットフォーム）**
 
 ### 8. The Formula and The Shield（一時所得）
 - **タイトル**：一時所得の計算、最後にするのは？【FP2級】
@@ -245,6 +246,7 @@ FP学習ソング２級/Vol2/ショートサムネイル/NN_<曲名>_カバー.p
 | 4 | Wait Longer, Wait Shorter（就業不能と所得補償） | ✅2026-12-01 |
 | 5 | Through the Company Gate（団体保険） | ✅2026-12-02 |
 | 6 | The Ruler That Changed Everything（2019年の経理処理） | ✅2026-12-03 |
-| 7〜15 | | ⬜ |
+| 7 | The Day of Settlement（精算） | ✅2026-12-05 |
+| 8〜15 | | ⬜ |
 
 ⚠️**Vol.2ショートは11/24開始の予定だったが、相続AD（試験12/6）を優先したため11/28開始。**
