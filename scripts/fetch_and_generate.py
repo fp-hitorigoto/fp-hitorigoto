@@ -481,6 +481,13 @@ def fetch_new_items(processed: set) -> list:
                     processed.add(item_id)
                     continue
 
+                # 会議の記録・開催案内は中身が薄くなるため除外
+                EXCLUDE_MEETING_KEYWORDS = ["議事録", "議事次第", "議事要旨", "開催案内", "開催します", "傍聴"]
+                if "金融政策決定会合" not in title and any(kw in title for kw in EXCLUDE_MEETING_KEYWORDS):
+                    print(f"    ⏭️ スキップ（会議記録・開催案内）: {title[:40]}")
+                    processed.add(item_id)
+                    continue
+
                 # FP関連キーワードフィルタリング
                 search_text = title + " " + description
                 if not any(kw in search_text for kw in FP_KEYWORDS):
