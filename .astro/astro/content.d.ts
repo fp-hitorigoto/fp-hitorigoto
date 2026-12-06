@@ -1706,6 +1706,209 @@ declare module 'astro:content' {
   collection: "articles";
   data: InferEntrySchema<"articles">
 } & { render(): Render[".md"] };
+"2026-11-13-trends-57945695e1.md": {
+	id: "2026-11-13-trends-57945695e1.md";
+  slug: "2026-11-13-trends-57945695e1";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-14-trends-96e7df03e6.md": {
+	id: "2026-11-14-trends-96e7df03e6.md";
+  slug: "2026-11-14-trends-96e7df03e6";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-15-trends-6a2de10a75.md": {
+	id: "2026-11-15-trends-6a2de10a75.md";
+  slug: "2026-11-15-trends-6a2de10a75";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-16-trends-e6e8c8314d.md": {
+	id: "2026-11-16-trends-e6e8c8314d.md";
+  slug: "2026-11-16-trends-e6e8c8314d";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-17-trends-2550ea4695.md": {
+	id: "2026-11-17-trends-2550ea4695.md";
+  slug: "2026-11-17-trends-2550ea4695";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-18-trends-dc3ee3d9ec.md": {
+	id: "2026-11-18-trends-dc3ee3d9ec.md";
+  slug: "2026-11-18-trends-dc3ee3d9ec";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-19-trends-c3bdec1040.md": {
+	id: "2026-11-19-trends-c3bdec1040.md";
+  slug: "2026-11-19-trends-c3bdec1040";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-20-trends-db120ce5e9.md": {
+	id: "2026-11-20-trends-db120ce5e9.md";
+  slug: "2026-11-20-trends-db120ce5e9";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-21-trends-0d9ca608af.md": {
+	id: "2026-11-21-trends-0d9ca608af.md";
+  slug: "2026-11-21-trends-0d9ca608af";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-22-kojin-kokusai-nisa.md": {
+	id: "2026-11-22-kojin-kokusai-nisa.md";
+  slug: "2026-11-22-kojin-kokusai-nisa";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-22-trends-02349d2c29.md": {
+	id: "2026-11-22-trends-02349d2c29.md";
+  slug: "2026-11-22-trends-02349d2c29";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-23-trends-2289092bf9.md": {
+	id: "2026-11-23-trends-2289092bf9.md";
+  slug: "2026-11-23-trends-2289092bf9";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-24-trends-bfdc553a56.md": {
+	id: "2026-11-24-trends-bfdc553a56.md";
+  slug: "2026-11-24-trends-bfdc553a56";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-25-trends-a7b447fa03.md": {
+	id: "2026-11-25-trends-a7b447fa03.md";
+  slug: "2026-11-25-trends-a7b447fa03";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-26-trends-be3a2156f5.md": {
+	id: "2026-11-26-trends-be3a2156f5.md";
+  slug: "2026-11-26-trends-be3a2156f5";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-27-trends-0c98ca8e85.md": {
+	id: "2026-11-27-trends-0c98ca8e85.md";
+  slug: "2026-11-27-trends-0c98ca8e85";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-28-trends-5e49311e44.md": {
+	id: "2026-11-28-trends-5e49311e44.md";
+  slug: "2026-11-28-trends-5e49311e44";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-29-trends-40170a94c2.md": {
+	id: "2026-11-29-trends-40170a94c2.md";
+  slug: "2026-11-29-trends-40170a94c2";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-11-30-trends-46aa70a2bb.md": {
+	id: "2026-11-30-trends-46aa70a2bb.md";
+  slug: "2026-11-30-trends-46aa70a2bb";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-01-22665a57243a.md": {
+	id: "2026-12-01-22665a57243a.md";
+  slug: "2026-12-01-22665a57243a";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-01-trends-08c6a73f12.md": {
+	id: "2026-12-01-trends-08c6a73f12.md";
+  slug: "2026-12-01-trends-08c6a73f12";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-02-trends-7eef4be196.md": {
+	id: "2026-12-02-trends-7eef4be196.md";
+  slug: "2026-12-02-trends-7eef4be196";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-03-3a0b1f80ef12.md": {
+	id: "2026-12-03-3a0b1f80ef12.md";
+  slug: "2026-12-03-3a0b1f80ef12";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-03-trends-3766da0f4c.md": {
+	id: "2026-12-03-trends-3766da0f4c.md";
+  slug: "2026-12-03-trends-3766da0f4c";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-04-810c5ae3fba9.md": {
+	id: "2026-12-04-810c5ae3fba9.md";
+  slug: "2026-12-04-810c5ae3fba9";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-04-878e4d847d6e.md": {
+	id: "2026-12-04-878e4d847d6e.md";
+  slug: "2026-12-04-878e4d847d6e";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-04-trends-da3f19bde6.md": {
+	id: "2026-12-04-trends-da3f19bde6.md";
+  slug: "2026-12-04-trends-da3f19bde6";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-05-trends-a7b0dd639e.md": {
+	id: "2026-12-05-trends-a7b0dd639e.md";
+  slug: "2026-12-05-trends-a7b0dd639e";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
+"2026-12-06-trends-7c0a633541.md": {
+	id: "2026-12-06-trends-7c0a633541.md";
+  slug: "2026-12-06-trends-7c0a633541";
+  body: string;
+  collection: "articles";
+  data: InferEntrySchema<"articles">
+} & { render(): Render[".md"] };
 "boj-rate-hike-mortgage-2026.md": {
 	id: "boj-rate-hike-mortgage-2026.md";
   slug: "boj-rate-hike-mortgage-2026";
