@@ -50,6 +50,40 @@ const colorMap: Record<string, string> = {
     </div>
   </section>
 
+  <!-- サイト内検索 -->
+  <section class="mb-10" id="search-section">
+    <h2 class="text-lg font-bold text-navy-800 mb-4">記事を検索する</h2>
+    <div id="search"></div>
+    <link href={`${import.meta.env.BASE_URL}pagefind/pagefind-ui.css`} rel="stylesheet" />
+    <script is:inline define:vars={{ base: import.meta.env.BASE_URL }}>
+      window.addEventListener('DOMContentLoaded', function () {
+        var s = document.createElement('script');
+        s.src = base + 'pagefind/pagefind-ui.js';
+        s.onload = function () {
+          new PagefindUI({
+            element: '#search',
+            showImages: false,
+            showSubResults: false,
+            excerptLength: 40,
+            translations: {
+              placeholder: 'キーワードで検索（例：NISA、介護保険、贈与税）',
+              clear_search: 'クリア',
+              zero_results: '「[SEARCH_TERM]」に一致する記事は見つかりませんでした',
+              many_results: '[COUNT]件の記事が見つかりました',
+              one_result: '[COUNT]件の記事が見つかりました',
+              searching: '検索中…',
+            },
+          });
+        };
+        s.onerror = function () {
+          var el = document.getElementById('search-section');
+          if (el) el.style.display = 'none';
+        };
+        document.body.appendChild(s);
+      });
+    </script>
+  </section>
+
   <!-- カテゴリナビ -->
   <section class="mb-10">
     <h2 class="text-lg font-bold text-navy-800 mb-4">カテゴリから探す</h2>
