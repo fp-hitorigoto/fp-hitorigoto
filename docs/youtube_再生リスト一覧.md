@@ -9,7 +9,8 @@
 | Vol.1 ライフプランニングと資金計画 | 14 | https://www.youtube.com/playlist?list=PLcRF7zLO1qao |
 | Vol.2 リスク管理 | 15 | https://www.youtube.com/playlist?list=PLYO7tILmVGoo |
 | **Vol.3 金融資産運用** | 15 | https://www.youtube.com/playlist?list=PLMeVP2dLfEFA |
-| まとめ（全曲連続） | 2 | https://www.youtube.com/playlist?list=PLDQNZ0PLMlI4 |
+| Vol.4 タックスプランニング | 1 | https://www.youtube.com/playlist?list=PLNxAZIMUYdl0 |
+| まとめ（全曲連続） | 3 | https://www.youtube.com/playlist?list=PLDQNZ0PLMlI4 |
 
 ## 相続アドバイザー2級
 | 再生リスト | 本数 | URL |

@@ -22,4 +22,4 @@
 | 15 | Balance of Tomorrow 〜アセットアロケーションという物語の完成〜 | https://youtu.be/xyw7Oo_CDZo |
 
 ⚠️公開前でもURLは確定しているので、ショートの説明文に先に書いてよい。
-⚠️まとめ動画は未制作。できたらここに追記する。
+✅まとめ動画（2026-12-11公開）：https://youtu.be/V0KdThq2mJw
