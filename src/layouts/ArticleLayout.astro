@@ -83,3 +83,11 @@ const formattedDate = new Intl.DateTimeFormat('ja-JP', {
 
   </article>
 </BaseLayout>
+
+<style is:global>
+  /* 記事の表：短い語を途中で折り返さない */
+  .prose .nw { white-space: nowrap; }
+  @media (min-width: 640px) {
+    .prose .exam { white-space: nowrap; }
+  }
+</style>
