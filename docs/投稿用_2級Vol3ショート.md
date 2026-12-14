@@ -230,8 +230,8 @@ FP学習ソング２級/Vol3/ショートサムネイル/NN_<曲名>_カバー.p
 
 | 本 | 曲 | 投稿日 |
 |---|---|---|
-| 1 | Turn of the Tide（金融政策） | ⬜ |
-| 2 | Reading the Room（経済指標） | ⬜ |
+| 1 | Turn of the Tide（金融政策） | ✅ 2026-12-13 |
+| 2 | Reading the Room（経済指標） | ✅ 2026-12-14 |
 | 3 | The Math of Trust（債券利回り） | ⬜ |
 | 4 | Falling Grade（デュレーション・格付け） | ⬜ |
 | 5 | Beyond the Numbers（株式指標） | ⬜ |
