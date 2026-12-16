@@ -74,6 +74,15 @@ const formattedDate = new Intl.DateTimeFormat('ja-JP', {
       </div>
     )}
 
+    <!-- コメントの案内 -->
+    <div class="mt-8 p-4 bg-gray-50 border border-gray-200 rounded-lg" data-pagefind-ignore>
+      <p class="text-gray-700 mb-2">あなたの「ひとりごと」も、よければ<span class="inline-block">noteで聞かせてください。</span></p>
+      <div class="flex flex-wrap gap-x-6 gap-y-1 text-sm font-medium">
+        <a href="https://note.com/fp_hitorigoto" target="_blank" rel="noopener noreferrer" class="text-navy-700 underline hover:text-navy-900">note「FPのひとりごと」</a>
+        <a href="https://www.youtube.com/@hinomaru_study" target="_blank" rel="noopener noreferrer" class="text-navy-700 underline hover:text-navy-900">YouTube「HINOMARU Study Music」</a>
+      </div>
+    </div>
+
     <!-- ナビゲーション -->
     <div class="mt-8 pt-6 border-t border-gray-200" data-pagefind-ignore>
       <a href={import.meta.env.BASE_URL} class="inline-flex items-center text-navy-700 hover:text-navy-900 font-medium">
