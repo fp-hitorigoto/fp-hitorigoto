@@ -26,6 +26,12 @@ SCRIPT_DIR = Path(__file__).parent
 PROJECT_ROOT = SCRIPT_DIR.parent
 ARTICLES_DIR = PROJECT_ROOT / "src" / "content" / "articles"
 REVIEW_HOLD_DIR = PROJECT_ROOT / "docs" / "review_hold"
+DRAFTS_DIR = PROJECT_ROOT / "docs" / "drafts_blog"  # 自動生成した記事の置き場（サイトには出ない。確認後に ARTICLES_DIR へ移す）
+
+
+def _article_files() -> list:
+    """公開済みの記事と、確認待ちの下書きの両方を返す（重複チェック用）"""
+    return list(ARTICLES_DIR.glob("*.md")) + list(DRAFTS_DIR.glob("*.md"))
 
 MAX_ARTICLES_PER_RUN = 1  # 1日1本に制限
 
@@ -112,7 +118,7 @@ def get_recent_titles(days: int = 14) -> list:
     """直近days日以内に公開された記事タイトルを返す（同一ニュース重複判定用）"""
     cutoff = datetime.now(timezone.utc).date() - timedelta(days=days)
     recent = []
-    for md_file in ARTICLES_DIR.glob("*.md"):
+    for md_file in _article_files():
         try:
             content = md_file.read_text(encoding="utf-8")
             title_match = re.search(r'^title:\s*"?(.+?)"?\s*$', content, re.MULTILINE)
@@ -534,7 +540,7 @@ def get_recent_articles_meta(days: int = 90) -> list:
     """直近days日の記事のタイトルと要約を返す（重複チェック用）"""
     cutoff = datetime.now(timezone.utc).date() - timedelta(days=days)
     metas = []
-    for md_file in ARTICLES_DIR.glob("*.md"):
+    for md_file in _article_files():
         try:
             content = md_file.read_text(encoding="utf-8")
             title_match = re.search(r'^title:\s*"?(.+?)"?\s*$', content, re.MULTILINE)
@@ -699,12 +705,13 @@ def save_article(title: str, body: str, category: str, keyword: str, date_warnin
     slug = slugify(title)
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     filename = f"{date_str}-{slug}.md"
-    filepath = ARTICLES_DIR / filename
+    DRAFTS_DIR.mkdir(parents=True, exist_ok=True)
+    filepath = DRAFTS_DIR / filename
 
-    if filepath.exists():
+    if filepath.exists() or (ARTICLES_DIR / filename).exists():
         slug = slug + "-" + hashlib.md5(keyword.encode()).hexdigest()[:6]
         filename = f"{date_str}-{slug}.md"
-        filepath = ARTICLES_DIR / filename
+        filepath = DRAFTS_DIR / filename
 
     excerpt = extract_excerpt(body)
 
@@ -750,7 +757,7 @@ excerpt: "{excerpt_escaped}"
     with open(filepath, "w", encoding="utf-8") as f:
         f.write(frontmatter + body)
 
-    print(f"    ✅ 保存: {filename}")
+    print(f"    ✅ 下書き保存: docs/drafts_blog/{filename}")
     if date_warning:
         print(f"    ⚠️ 軽微な指摘あり: {date_warning}")
     return True

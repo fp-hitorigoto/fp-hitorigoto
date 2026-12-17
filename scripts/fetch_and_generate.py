@@ -331,6 +331,12 @@ SCRIPT_DIR = Path(__file__).parent
 PROJECT_ROOT = SCRIPT_DIR.parent
 ARTICLES_DIR = PROJECT_ROOT / "src" / "content" / "articles"
 PROCESSED_FILE = SCRIPT_DIR / "processed_items.json"
+DRAFTS_DIR = PROJECT_ROOT / "docs" / "drafts_blog"  # 自動生成した記事の置き場（サイトには出ない。確認後に ARTICLES_DIR へ移す）
+
+
+def _article_files() -> list:
+    """公開済みの記事と、確認待ちの下書きの両方を返す（重複チェック用）"""
+    return list(ARTICLES_DIR.glob("*.md")) + list(DRAFTS_DIR.glob("*.md"))
 
 # 1回の実行で生成する記事の最大数（1日1本に制限）
 MAX_ARTICLES_PER_RUN = 1
@@ -370,7 +376,7 @@ def slugify(text: str) -> str:
 def get_existing_titles() -> list:
     """既存記事のタイトル一覧を取得する"""
     titles = []
-    for md_file in ARTICLES_DIR.glob("*.md"):
+    for md_file in _article_files():
         try:
             content = md_file.read_text(encoding="utf-8")
             match = re.search(r'^title:\s*"?(.+?)"?\s*$', content, re.MULTILINE)
@@ -631,13 +637,14 @@ def save_article(item: dict, body: str, date_warning: str = "") -> bool:
     slug = slugify(item["title"])
     date_str = item["pub_date"].strftime("%Y-%m-%d")
     filename = f"{date_str}-{slug}.md"
-    filepath = ARTICLES_DIR / filename
+    DRAFTS_DIR.mkdir(parents=True, exist_ok=True)
+    filepath = DRAFTS_DIR / filename
 
     # 重複ファイル名の回避
-    if filepath.exists():
+    if filepath.exists() or (ARTICLES_DIR / filename).exists():
         slug = f"{slug}-{item['id'][:6]}"
         filename = f"{date_str}-{slug}.md"
-        filepath = ARTICLES_DIR / filename
+        filepath = DRAFTS_DIR / filename
 
     excerpt = extract_excerpt(body)
 
@@ -682,7 +689,7 @@ excerpt: "{excerpt_escaped}"
     with open(filepath, "w", encoding="utf-8") as f:
         f.write(frontmatter + body)
 
-    print(f"    ✅ 保存: {filename}")
+    print(f"    ✅ 下書き保存: docs/drafts_blog/{filename}")
     if date_warning:
         print(f"    ⚠️ 日付要確認: {date_warning}")
     return True
