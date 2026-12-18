@@ -94,6 +94,9 @@ const formattedDate = new Intl.DateTimeFormat('ja-JP', {
 </BaseLayout>
 
 <style is:global>
+  /* 引用の枠に自動で付く引用符は出さない（過去問の選択肢の一部に見えるため） */
+  .prose blockquote p:first-of-type::before,
+  .prose blockquote p:last-of-type::after { content: none; }
   /* 記事の表：短い語を途中で折り返さない */
   .prose .nw { white-space: nowrap; }
   @media (min-width: 640px) {
